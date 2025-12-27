@@ -1,0 +1,3 @@
+*.o
+sentinel
+sentinel.log
